@@ -12,6 +12,21 @@ You can download a list of the information you have been asked to retrieve about
 ## The Challenge Report
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/9768131f-e22f-4917-915b-d5b443928a7f" />
 
+## Methodology
+The investigation followed a structured OSINT approach\
+*  Username reconnaissance with help of search engines
+*  Social media profiling (twitter, blogger)
+*  Encoded data analysis (Base64, hexa decimal decoding)
+*  Link analysis
+*  Cross-paltform identity correlation
+
+## Skills Demonstrated
+*  OSINT
+*  Digital footprint analysis
+*  Data decoding
+*  Identity Correlation
+*  Threat profiling
+
 ## SOLUTION
 ### Step 1
 I googled the given twitter handle of the hacker (@sp1ritfyre)\
